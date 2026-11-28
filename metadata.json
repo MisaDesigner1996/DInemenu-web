@@ -1,0 +1,8 @@
+{
+  "name": "Remix Dine Menu",
+  "description": "Design, translate, and launch interactive QR dine-in menus, tablet menus, and zero-commission online ordering for restaurants, cafes, and hotels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,208 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --color-brand: #01A369;
+  --color-brand-dark: #017A4F;
+  --color-brand-mint: #A7F3D0;
+  --color-brand-soft: #D1FAE5;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    color: #0A0A0A;
+    background-color: #FFFFFF;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.hero-mint-gradient {
+  background: radial-gradient(120% 90% at 50% 0%, #D9FCEB 0%, #9CF0C8 52%, #6FE6AF 100%);
+}
+
+.cta-mint-gradient {
+  background: radial-gradient(110% 100% at 50% 15%, #D9FCEB 0%, #99EFC6 55%, #6EE7B0 100%);
+}
+
+.mint-text-gradient {
+  background: linear-gradient(180deg, #6CE3AC 0%, #01A369 52%, #9EEEC9 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee-scroll 18s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+  }
+}
+
+.font-serif-editorial {
+  font-family: "Source Serif 4", Georgia, serif;
+}
+
+.hb-scalloped-edge-top {
+  background-image: radial-gradient(circle at 28px 0px, #F3FBF7 20px, #FFFFFF 20.5px);
+  background-size: 56px 28px;
+  background-repeat: repeat-x;
+}
+
+.hb-scalloped-edge-bottom {
+  background-image: radial-gradient(circle at 28px 28px, #F3FBF7 20px, #FFFFFF 20.5px);
+  background-size: 56px 28px;
+  background-repeat: repeat-x;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* ============================================================
+   Option 3: Exact Tabella Design & Typography × DineMenu Palette
+   ============================================================ */
+.tabella-theme {
+  --tb-text-primary: #1A2420;
+  --tb-text-secondary: rgba(26, 36, 32, 0.52);
+  --tb-white: #ffffff;
+  --tb-white-50: rgba(255, 255, 255, 0.55);
+  --tb-accent: #6FE6AF;
+  --tb-accent-dark: #01A369;
+  --tb-accent-deep: #017A4F;
+  --tb-accent-green: #8DF0C1;
+  --tb-bg-dark: #101A16;
+  --tb-surface: #ECF4F0;
+  --tb-surface-dark: #1C2B25;
+  --tb-surface-dark-100: #14211C;
+  --tb-surface-dp: #F8FCFA;
+  --tb-surface-grey: #DFEBE5;
+  --tb-font-primary: "Red Hat Display", sans-serif;
+  --tb-font-hand: "Caveat", cursive;
+  font-family: var(--tb-font-primary);
+  color: var(--tb-text-primary);
+  background-color: #FFFFFF;
+}
+
+.tabella-theme .font-tb {
+  font-family: var(--tb-font-primary);
+}
+
+.tabella-theme .font-caveat {
+  font-family: var(--tb-font-hand);
+}
+
+.tb-title-h1 {
+  font-family: "Red Hat Display", sans-serif;
+  font-size: clamp(2.15rem, 1.35rem + 3.1vw, 4.15rem);
+  font-weight: 500;
+  line-height: 112%;
+  letter-spacing: -0.025em;
+}
+
+.tb-title-h2 {
+  font-family: "Red Hat Display", sans-serif;
+  font-size: clamp(1.75rem, 1.0462rem + 2.8653vw, 3.625rem);
+  font-weight: 500;
+  line-height: 120%;
+}
+
+.tb-title-h3 {
+  font-family: "Red Hat Display", sans-serif;
+  font-size: clamp(1.35rem, 1.2rem + 0.45vw, 1.75rem);
+  font-weight: 600;
+  line-height: 120%;
+}
+
+.tb-title-h4 {
+  font-family: "Red Hat Display", sans-serif;
+  font-size: clamp(1.75rem, 1.3979rem + 1.5023vw, 2.75rem);
+  font-weight: 500;
+  line-height: 120%;
+}
+
+/* Exact Tabella Notched Ticket Clip-Paths */
+.tb-clip-horizontal {
+  clip-path: polygon(
+    0% 5.053%, .025% 4.233%, .097% 3.456%, .213% 2.731%, .368% 2.069%, .558% 1.48%, .78% .975%, 1.03% .564%, 1.304% .258%, 1.597% .066%, 1.906% 0%,
+    55.108% 0%, 55.271% .018%, 55.431% .073%, 55.59% .164%, 55.745% .29%, 55.895% .451%,
+    57.706% 2.627%, 58.016% 2.917%, 58.336% 3.06%, 58.498% 3.078%, 58.821% 3.002%, 59.137% 2.781%, 59.289% 2.616%,
+    61.059% .461%, 61.211% .297%, 61.368% .168%, 61.528% .075%, 61.69% .019%, 61.855% 0%,
+    98.094% 0%, 98.403% .066%, 98.696% .258%, 98.97% .564%, 99.219% .975%, 99.442% 1.48%, 99.632% 2.069%, 99.787% 2.731%, 99.903% 3.456%, 99.975% 4.233%, 100% 5.053%,
+    100% 94.947%, 99.975% 95.767%, 99.903% 96.544%, 99.787% 97.269%, 99.632% 97.931%, 99.442% 98.52%, 99.219% 99.025%, 98.97% 99.436%, 98.696% 99.742%, 98.403% 99.934%, 98.094% 100%,
+    61.898% 100%, 61.717% 99.977%, 61.539% 99.909%, 61.363% 99.797%, 61.193% 99.641%, 61.028% 99.442%,
+    59.364% 97.177%, 59.027% 96.822%, 58.676% 96.643%, 58.498% 96.619%, 58.143% 96.705%, 57.798% 96.967%, 57.631% 97.165%,
+    55.926% 99.455%, 55.763% 99.649%, 55.594% 99.801%, 55.421% 99.911%, 55.244% 99.978%, 55.065% 100%,
+    1.906% 100%, 1.597% 99.934%, 1.304% 99.742%, 1.03% 99.436%, .78% 99.025%, .558% 98.52%, .368% 97.931%, .213% 97.269%, .097% 96.544%, .025% 95.767%, 0% 94.947%
+  );
+}
+
+.tb-clip-vertical {
+  clip-path: polygon(
+    5.911% 100%, 4.952% 99.939%, 4.043% 99.76%, 3.195% 99.476%, 2.42% 99.093%, 1.731% 98.624%, 1.141% 98.076%, .66% 97.461%, .301% 96.787%, .077% 96.064%, 0% 95.302%,
+    0% 65.304%, .041% 64.751%, .163% 64.208%, .364% 63.681%, .641% 63.176%, .993% 62.698%,
+    3.591% 59.6%, 4.25% 58.552%, 4.558% 57.433%, 4.582% 56.863%, 4.369% 55.736%, 3.81% 54.669%, 3.402% 54.174%,
+    1.182% 51.822%, .765% 51.314%, .435% 50.771%, .195% 50.2%, .049% 49.609%, 0% 49.003%,
+    0% 4.858%, .077% 4.096%, .301% 3.373%, .66% 2.699%, 1.141% 2.083%, 1.731% 1.536%, 2.42% 1.066%, 3.195% .684%, 4.043% .399%, 4.952% .221%, 5.911% .16%,
+    94.089% .16%, 95.048% .221%, 95.957% .399%, 96.805% .684%, 97.58% 1.066%, 98.269% 1.536%, 98.859% 2.083%, 99.34% 2.699%, 99.699% 3.373%, 99.923% 4.096%, 100% 4.858%,
+    100% 48.951%, 99.948% 49.576%, 99.793% 50.185%, 99.539% 50.771%, 99.189% 51.327%, 98.747% 51.844%,
+    96.685% 53.941%, 95.884% 55.032%, 95.483% 56.222%, 95.432% 56.834%, 95.633% 58.048%, 96.234% 59.197%, 96.685% 59.726%,
+    98.747% 61.823%, 99.189% 62.341%, 99.539% 62.896%, 99.793% 63.483%, 99.948% 64.092%, 100% 64.716%,
+    100% 95.302%, 99.923% 96.064%, 99.699% 96.787%, 99.34% 97.461%, 98.859% 98.076%, 98.269% 98.624%, 97.58% 99.093%, 96.805% 99.476%, 95.957% 99.76%, 95.048% 99.939%, 94.089% 100%
+  );
+}
+
+.tb-clip-feature-card {
+  clip-path: polygon(
+    2.162% 100%, 1.478% 99.883%, .885% 99.559%, .417% 99.064%, .11% 98.436%, 0% 97.713%,
+    0% 54.157%, .065% 53.602%, .252% 53.085%, .677% 52.495%,
+    3.088% 50.086%, 3.518% 49.487%, 3.766% 48.442%, 3.534% 47.393%, 3.114% 46.787%,
+    .652% 44.247%, .242% 43.663%, .062% 43.154%, 0% 42.61%,
+    0% 2.287%, .11% 1.564%, .417% .936%, .885% .441%, 1.478% .117%, 2.162% 0%,
+    97.838% 0%, 98.522% .117%, 99.115% .441%, 99.583% .936%, 99.89% 1.564%, 100% 2.287%,
+    100% 42.751%, 99.918% 43.376%, 99.679% 43.951%, 99.504% 44.208%,
+    97.319% 47.005%, 97.003% 47.548%, 96.823% 48.453%, 96.996% 49.359%, 97.308% 49.905%,
+    99.515% 52.773%, 99.758% 53.165%, 99.955% 53.75%, 100% 54.217%,
+    100% 97.713%, 99.89% 98.436%, 99.583% 99.064%, 99.115% 99.559%, 98.522% 99.883%, 97.838% 100%
+  );
+}
+
+.tb-clip-enterprise {
+  clip-path: polygon(
+    0% 5.05%, 0.4% 2.4%, 1.2% 0.6%, 2% 0%, 98% 0%, 98.8% 0.6%, 99.6% 2.4%, 100% 5.05%,
+    100% 94.95%, 99.6% 97.6%, 98.8% 99.4%, 98% 100%, 2% 100%, 1.2% 99.4%, 0.4% 97.6%, 0% 94.95%
+  );
+}
+
+@media (max-width: 767px) {
+  .tb-clip-horizontal,
+  .tb-clip-vertical,
+  .tb-clip-feature-card {
+    clip-path: none;
+    border-radius: 1.5rem;
+  }
+}
+
+
